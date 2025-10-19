@@ -1,1 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12주 스트렝스 발달 프로그램</title>
+    
+    <!-- PWA 메타데이터 -->
+    <link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiMTLso7wg7Iqk7Yq47Lel7Iqk66ek7YOc7J6Q7JqU66Ch7Iuc7J6EIiwic2hvcnRfbmFtZSI6Iu2MjO2KvOu9vO2EtOyKpOyVsSDtmIjsnYQiLCJkZXNjcmlwdGlvbiI6Iuq0nO2UhOuRnCDrtLDtg4jsq6Ag66KY7J2RIjJQV0Eg7Iqk7Yq47Lel7Iqk65Ok7J2k66a07J2RIiwic3RhcnRfdXJsIjoiLi8iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImJhY2tncm91bmRfY29sb3IiOiIjMWYyOTM3IiwidGhlbWVfY29sb3IiOiIjMjE4ZDhkIiwib3JpZW50YXRpb24iOiJwb3J0cmFpdCIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWwsJTNDc3ZnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyclMjB2aWV3Qm94PSc0IDQgNjAgNjAnJTNFJTNDcmVjdCB3aWR0aD0nNjAnIGhlaWdodD0nNjAnIGZpbGw9JyUyMzIxOGQ4ZCcgcng9JzEyJy8lM0UlM0N0ZXh0IHg9JzMyJyB5PSc0MCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nd2hpdGUnJTNFJUYwJTlGJTkyJUFBJTNDL3RleHQlM0UlM0Mvc3ZnJTNFIiwic2l6ZXMiOiIxOTJ4MTkyIiwidHlwZSI6ImltYWdlL3N2Zyt4bWwifV19">
+    <meta name="theme-color" content="#218d8d">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="스트렝스앱">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <h1>12주 스트렝스 발달 프로그램</h1>
+            <p>최적 자동증량 & 휴식시간 포함</p>
+        </header>
 
+        <main class="main-content">
+            <!-- 모바일 설치 안내 섹션 -->
+            <section class="install-guide card">
+                <div class="card__body">
+                    <h2>📱 모바일 설치 안내</h2>
+                    
+                    <div class="install-grid">
+                        <div class="install-section">
+                            <h3>🍎 iPhone/iPad 설치</h3>
+                            <ol>
+                                <li>Safari 브라우저에서 이 페이지 열기</li>
+                                <li>하단 공유 버튼 (📤) 탭</li>
+                                <li>"홈 화면에 추가" 선택</li>
+                                <li>"추가" 버튼 탭하여 설치 완료</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="install-section">
+                            <h3>🤖 Android 설치</h3>
+                            <ol>
+                                <li>Chrome 브라우저에서 이 페이지 열기</li>
+                                <li>우상단 메뉴 버튼 (⋮) 탭</li>
+                                <li>"홈 화면에 추가" 또는 "앱 설치" 선택</li>
+                                <li>"설치" 버튼 탭하여 설치 완료</li>
+                            </ol>
+                        </div>
+                    </div>
+                    
+                    <div class="offline-info">
+                        <h4>⚡ 오프라인 사용법</h4>
+                        <ul>
+                            <li>설치 후 인터넷 없이도 앱 사용 가능</li>
+                            <li>입력한 무게와 체크박스 상태 자동 저장</li>
+                            <li>앱을 닫아도 데이터 유지</li>
+                            <li>헬스장에서 네트워크 없이 사용 가능</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 무게 입력 섹션 -->
+            <section class="input-section card">
+                <div class="card__body">
+                    <h2>시작 무게 입력</h2>
+                    
+                    <div class="input-grid">
+                        <div class="form-group">
+                            <label class="form-label">스쿼트 1RM (kg)</label>
+                            <input type="number" id="squat-input" class="form-control" placeholder="100" step="1.25" min="20" max="300">
+                            <small>💪 스트렝스 발달</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">벤치프레스 1RM (kg)</label>
+                            <input type="number" id="bench-input" class="form-control" placeholder="80" step="1.25" min="20" max="200">
+                            <small>💪 스트렝스 발달</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">데드리프트 1RM (kg)</label>
+                            <input type="number" id="deadlift-input" class="form-control" placeholder="120" step="1.25" min="30" max="350">
+                            <small>💪 스트렝스 발달</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">오버헤드프레스 1RM (kg)</label>
+                            <input type="number" id="ohp-input" class="form-control" placeholder="60" step="1.25" min="15" max="150">
+                            <small>💪 스트렝스 발달</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">맥길풀업 추가중량 (kg)</label>
+                            <input type="number" id="mcgill-input" class="form-control" placeholder="0" step="2.5" min="0" max="50">
+                            <small>⚡ 등 근력 + 신경계</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">바벨불가리안스플릿스쿼트 (kg)</label>
+                            <input type="number" id="bulgarian-input" class="form-control" placeholder="40" step="2.5" min="20" max="100">
+                            <small>🏋️ 스쿼트 향상 + 밸런스</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">사이드레터럴레이즈 (kg)</label>
+                            <input type="number" id="lateral-input" class="form-control" placeholder="3" step="0.5" min="1" max="20">
+                            <small>💎 어깨 근비대</small>
+                        </div>
+                    </div>
+                    
+                    <div class="btn-container">
+                        <button type="button" id="generate-btn" class="btn btn--primary btn--full-width" onclick="handleGenerateTable()">12주 프로그램 생성하기</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 루틴 정보 섹션 -->
+            <section class="routine-info card hidden" id="routine-info">
+                <div class="card__body">
+                    <h3>프로그램 구조</h3>
+                    <div class="routine-grid">
+                        <div class="routine-card">
+                            <h4>A 루틴 (주 2회)</h4>
+                            <ul>
+                                <li>스쿼트 (로우바)</li>
+                                <li>벤치프레스</li>
+                                <li>맥길풀업</li>
+                            </ul>
+                        </div>
+                        <div class="routine-card">
+                            <h4>B 루틴 (주 1회)</h4>
+                            <ul>
+                                <li>데드리프트</li>
+                                <li>오버헤드프레스</li>
+                                <li>바벨불가리안스플릿스쿼트</li>
+                                <li>사이드레터럴레이즈</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 프로그램 표 섹션 -->
+            <section class="table-section">
+                <div id="program-table-container" class="hidden">
+                    <h2>12주 자동 프로그레션 표</h2>
+                    <div id="program-table"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
